@@ -1,6 +1,7 @@
 [
   {
     "id": "chamomile",
+    "tags": ["sleep", "calm", "tummy"],
     "name": "캐모마일",
     "color": "#F3E3A1",
     "source": "plant",
@@ -14,6 +15,7 @@
   },
   {
     "id": "honey",
+    "tags": ["throat", "mood"],
     "name": "꿀",
     "color": "#F2C879",
     "source": "hive",
@@ -27,6 +29,7 @@
   },
   {
     "id": "lavender",
+    "tags": ["sleep", "mind"],
     "name": "라벤더",
     "color": "#C9B8E8",
     "source": "plant",
@@ -40,6 +43,7 @@
   },
   {
     "id": "lemon_balm",
+    "tags": ["calm", "mood"],
     "name": "레몬밤",
     "color": "#D4E8A6",
     "source": "plant",
@@ -53,6 +57,7 @@
   },
   {
     "id": "mint",
+    "tags": ["tummy", "heat"],
     "name": "민트",
     "color": "#B5E3CF",
     "source": "plant",
@@ -66,6 +71,7 @@
   },
   {
     "id": "ginger",
+    "tags": ["chill", "tummy", "throat"],
     "name": "생강",
     "color": "#E8C9A0",
     "source": "plant",
@@ -79,6 +85,7 @@
   },
   {
     "id": "rose",
+    "tags": ["mood", "mind"],
     "name": "장미",
     "color": "#F4BFC8",
     "source": "plant",
@@ -92,6 +99,7 @@
   },
   {
     "id": "hibiscus",
+    "tags": ["heat", "mood"],
     "name": "히비스커스",
     "color": "#E8A1A8",
     "source": "plant",

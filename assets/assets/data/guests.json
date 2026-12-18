@@ -20,8 +20,8 @@
         ],
         "recipe": "honey_rose",
         "clues": {
-          "honey": "목이 칼칼",
-          "rose": "기분도 축 처지"
+          "throat": "목이 칼칼",
+          "mood": "기분도 축 처지"
         },
         "forecast": "종일 외치느라 목이 칼칼하고 기분이 축 처진 손님",
         "wrongTea": {
@@ -57,8 +57,8 @@
         ],
         "recipe": "lemon_balm_rose",
         "clues": {
-          "lemon_balm": "어깨가 잔뜩 굳었어요",
-          "rose": "기분도 좀 시무룩"
+          "calm": "어깨가 잔뜩 굳었어요",
+          "mood": "기분도 좀 시무룩"
         },
         "forecast": "센 바람에 어깨가 굳고 기분이 시무룩한 손님",
         "wrongTea": {
@@ -88,14 +88,14 @@
           "오늘은… 편지를 안 나르고 왔어요. 가방도 집에 두고요.",
           "어깨가 가벼우니까 좀 이상해요. 뭘 잊고 온 것 같고요.",
           "사실 편지를 한 번 써 보고 싶었어요. 받기만 기다리지 말고요.",
-          "그런데 펜을 들고 보니, 누구한테 써야 할지 모르겠더라고요.",
-          "꽃 향에 단맛을 한 숟갈 넣은 차, 있을까요? 마시면서 생각해 볼게요."
+          "그런데 펜을 들고 보니, 누구한테 써야 할지 몰라 긴장돼요.",
+          "꽃 향에 단맛을 한 숟갈 넣은 차, 있을까요? 목이 칼칼해서요, 마시면서 생각해 볼게요."
         ],
         "clues": {
-          "chamomile": "꽃 향",
-          "honey": "단맛을 한 숟갈"
+          "calm": "긴장돼요",
+          "throat": "목이 칼칼"
         },
-        "forecast": "포근한 꽃 향에 단맛 한 숟갈이 생각나는 손님",
+        "forecast": "편지를 쓰려다 긴장하고 목이 칼칼한 손님",
         "onCorrect": [
           "…아, 알 것 같아요. 누구한테 쓸지요.",
           "잠깐만요, 펜 좀 빌려도 될까요? 금방 쓸게요.",
@@ -383,8 +383,8 @@
         ],
         "recipe": "chamomile_lemon_balm",
         "clues": {
-          "lemon_balm": "어깨가 돌처럼 굳었어요",
-          "chamomile": "포근하게 잠들"
+          "calm": "어깨가 돌처럼 굳었어요",
+          "sleep": "포근하게 잠들"
         },
         "forecast": "어깨가 돌처럼 굳고 포근하게 잠들고 싶은 손님",
         "wrongTea": {
@@ -421,8 +421,8 @@
         ],
         "recipe": "lavender_rose",
         "clues": {
-          "rose": "기분이 축 처지",
-          "lavender": "머릿속은 '내일 가야지'로 시끄러워요"
+          "mood": "기분이 축 처지",
+          "mind": "머릿속은 '내일 가야지'로 시끄러워요"
         },
         "forecast": "머릿속이 시끄럽고 기분이 축 처진 손님",
         "wrongTea": {
@@ -455,8 +455,8 @@
           "마음이 조용해지는 보랏빛 꽃이랑, 긴장을 풀던 레몬 향 잎을 같이 우린 차가 있을까요? 오늘은 그걸 천천히 마셔 보고 싶어요."
         ],
         "clues": {
-          "lavender": "마음이 조용해지는 보랏빛 꽃",
-          "lemon_balm": "긴장을 풀던 레몬 향 잎"
+          "mind": "마음이 조용해지는",
+          "calm": "긴장을 풀던"
         },
         "forecast": "마음이 조용해지는 꽃과 긴장을 풀어 주는 잎을 찾는 손님",
         "onCorrect": [
@@ -700,8 +700,8 @@
         ],
         "recipe": "ginger_rose",
         "clues": {
-          "ginger": "으슬으슬",
-          "rose": "기분도 축 처지"
+          "chill": "으슬으슬",
+          "mood": "기분도 축 처지"
         },
         "forecast": "먼 바다를 건너와 몸이 으슬으슬하고 기분이 축 처진 손님",
         "wrongTea": {
@@ -738,8 +738,8 @@
         ],
         "recipe": "lemon_balm_mint",
         "clues": {
-          "lemon_balm": "긴장돼서",
-          "mint": "더부룩"
+          "calm": "긴장돼서",
+          "tummy": "더부룩"
         },
         "forecast": "긴장해서 속이 꽉 막힌 듯 더부룩한 손님",
         "wrongTea": {
@@ -772,8 +772,8 @@
           "시원한 잎이랑 따뜻한 뿌리를 같이 우린 차, 있어요? 그런 차라면 바람도 좀 머물 수 있을 것 같아요."
         ],
         "clues": {
-          "mint": "시원한 잎",
-          "ginger": "따뜻한 뿌리"
+          "heat": "시원한 잎",
+          "chill": "따뜻한 뿌리"
         },
         "forecast": "시원한 잎과 따뜻한 뿌리를 함께 찾는 손님",
         "onCorrect": [
@@ -1018,8 +1018,8 @@
         ],
         "recipe": "chamomile_rose",
         "clues": {
-          "rose": "기분이 축 처져",
-          "chamomile": "포근하게 잠들"
+          "mood": "기분이 축 처져",
+          "sleep": "포근하게 잠들"
         },
         "forecast": "기분이 축 처져 포근하게 잠들지 못하는 손님",
         "wrongTea": {
@@ -1056,8 +1056,8 @@
         ],
         "recipe": "hibiscus_lemon_balm",
         "clues": {
-          "hibiscus": "후끈후끈",
-          "lemon_balm": "어깨에 힘이 잔뜩"
+          "heat": "후끈후끈",
+          "calm": "어깨에 힘이 잔뜩"
         },
         "forecast": "얼굴이 후끈하고 어깨에 힘이 잔뜩 들어간 손님",
         "wrongTea": {
@@ -1090,8 +1090,8 @@
           "꽃잎 향 위로 새콤한 붉은 빛이 번지는 차가 있을까요? 오늘은 저도 그런 빛이 되어 보고 싶어요."
         ],
         "clues": {
-          "rose": "꽃잎 향",
-          "hibiscus": "새콤한 붉은 빛"
+          "mood": "꽃잎 향",
+          "heat": "새콤한 붉은 빛"
         },
         "forecast": "꽃잎 향과 새콤한 붉은 빛을 찾는 손님",
         "onCorrect": [
@@ -1350,8 +1350,8 @@
         ],
         "recipe": "hibiscus_mint",
         "clues": {
-          "hibiscus": "후끈후끈",
-          "mint": "더부룩"
+          "heat": "후끈후끈",
+          "tummy": "더부룩"
         },
         "forecast": "오븐 열기에 후끈하고 맛보기 빵에 속이 더부룩한 손님",
         "wrongTea": {
@@ -1376,8 +1376,8 @@
         ],
         "recipe": "ginger_lemon_balm",
         "clues": {
-          "lemon_balm": "긴장",
-          "ginger": "울렁울렁"
+          "calm": "긴장",
+          "tummy": "울렁울렁"
         },
         "forecast": "큰일을 앞두고 긴장해 속이 울렁이는 손님",
         "wrongTea": {
@@ -1402,8 +1402,8 @@
         ],
         "recipe": "ginger_honey",
         "clues": {
-          "ginger": "으슬으슬",
-          "honey": "목까지 칼칼"
+          "chill": "으슬으슬",
+          "throat": "목까지 칼칼"
         },
         "forecast": "새벽 추위에 으슬으슬하고 목이 칼칼한 손님",
         "wrongTea": {
@@ -1428,8 +1428,8 @@
         ],
         "recipe": "chamomile_mint",
         "clues": {
-          "mint": "더부룩",
-          "chamomile": "포근하게 잠들"
+          "tummy": "더부룩",
+          "sleep": "포근하게 잠들"
         },
         "forecast": "배가 더부룩해 포근하게 잠들고 싶은 손님",
         "wrongTea": {
@@ -1454,8 +1454,8 @@
         ],
         "recipe": "honey_lemon_balm",
         "clues": {
-          "honey": "목이 칼칼",
-          "lemon_balm": "어깨도 딱딱하게 굳었"
+          "throat": "목이 칼칼",
+          "calm": "어깨도 딱딱하게 굳었"
         },
         "forecast": "목이 칼칼하고 어깨가 딱딱하게 굳은 손님",
         "wrongTea": {
@@ -1480,8 +1480,8 @@
         ],
         "recipe": "honey_mint",
         "clues": {
-          "honey": "목이 칼칼",
-          "mint": "더부룩"
+          "throat": "목이 칼칼",
+          "tummy": "더부룩"
         },
         "forecast": "종일 외쳐 목이 칼칼하고 배가 더부룩한 손님",
         "wrongTea": {
@@ -1544,8 +1544,8 @@
         ],
         "recipe": "lemon_balm_rose",
         "clues": {
-          "lemon_balm": "어깨가 딱딱하게 굳고",
-          "rose": "기분도 귀처럼 축 처져"
+          "calm": "어깨가 딱딱하게 굳고",
+          "mood": "기분도 귀처럼 축 처져"
         },
         "forecast": "어깨가 굳고 기분이 축 처진 손님",
         "wrongTea": {
@@ -1570,8 +1570,8 @@
         ],
         "recipe": "chamomile_rose",
         "clues": {
-          "rose": "기분이 축 처졌어요",
-          "chamomile": "포근하게 잠들"
+          "mood": "기분이 축 처졌어요",
+          "sleep": "포근하게 잠들"
         },
         "forecast": "기분이 축 처져 포근하게 잠들고 싶은 손님",
         "wrongTea": {
@@ -1596,8 +1596,8 @@
         ],
         "recipe": "lemon_balm_mint",
         "clues": {
-          "lemon_balm": "긴장돼요",
-          "mint": "더부룩"
+          "calm": "긴장돼요",
+          "tummy": "더부룩"
         },
         "forecast": "긴장한 데다 배까지 더부룩한 손님",
         "wrongTea": {
@@ -1622,8 +1622,8 @@
         ],
         "recipe": "hibiscus_lavender",
         "clues": {
-          "hibiscus": "땡볕",
-          "lavender": "머릿속이 어수선"
+          "heat": "땡볕",
+          "mind": "머릿속이 어수선"
         },
         "forecast": "땡볕에 지치고 머릿속이 어수선한 손님",
         "wrongTea": {
@@ -1648,8 +1648,8 @@
         ],
         "recipe": "honey_rose",
         "clues": {
-          "honey": "목이 칼칼",
-          "rose": "기분이 축 처졌어요"
+          "throat": "목이 칼칼",
+          "mood": "기분이 축 처졌어요"
         },
         "forecast": "목이 칼칼하고 기분이 축 처진 손님",
         "wrongTea": {
@@ -1674,8 +1674,8 @@
         ],
         "recipe": "chamomile_hibiscus",
         "clues": {
-          "chamomile": "포근하게 잠들",
-          "hibiscus": "새콤한"
+          "sleep": "포근하게 잠들",
+          "heat": "새콤한"
         },
         "forecast": "설레서 잠 못 들고 새콤한 게 당기는 손님",
         "wrongTea": {
@@ -1738,8 +1738,8 @@
         ],
         "recipe": "ginger_hibiscus",
         "clues": {
-          "hibiscus": "땡볕",
-          "ginger": "으슬으슬"
+          "heat": "땡볕",
+          "chill": "으슬으슬"
         },
         "forecast": "땡볕 장터와 찬 바다 사이에서 으슬으슬한 손님",
         "wrongTea": {
@@ -1764,8 +1764,8 @@
         ],
         "recipe": "hibiscus_honey",
         "clues": {
-          "honey": "목이 칼칼",
-          "hibiscus": "후끈후끈"
+          "throat": "목이 칼칼",
+          "heat": "후끈후끈"
         },
         "forecast": "종일 외쳐 목이 칼칼하고 땡볕에 후끈한 손님",
         "wrongTea": {
@@ -1790,8 +1790,8 @@
         ],
         "recipe": "ginger_lavender",
         "clues": {
-          "ginger": "으슬으슬",
-          "lavender": "머릿속은 아직도 안개처럼 어수선"
+          "chill": "으슬으슬",
+          "mind": "머릿속은 아직도 안개처럼 어수선"
         },
         "forecast": "몸이 으슬으슬하고 머릿속이 어수선한 손님",
         "wrongTea": {
@@ -1816,8 +1816,8 @@
         ],
         "recipe": "chamomile_ginger",
         "clues": {
-          "ginger": "울렁",
-          "chamomile": "포근하게 잠들"
+          "tummy": "울렁",
+          "sleep": "포근하게 잠들"
         },
         "forecast": "속이 울렁여 포근하게 잠들지 못하는 손님",
         "wrongTea": {
@@ -1842,8 +1842,8 @@
         ],
         "recipe": "hibiscus_lemon_balm",
         "clues": {
-          "hibiscus": "후끈후끈",
-          "lemon_balm": "어깨에 힘이 잔뜩"
+          "heat": "후끈후끈",
+          "calm": "어깨에 힘이 잔뜩"
         },
         "forecast": "후끈한 하루에 어깨에 힘이 잔뜩 들어간 손님",
         "wrongTea": {
@@ -1868,8 +1868,8 @@
         ],
         "recipe": "mint_rose",
         "clues": {
-          "mint": "더부룩",
-          "rose": "기분은 축 처졌어요"
+          "tummy": "더부룩",
+          "mood": "기분은 축 처졌어요"
         },
         "forecast": "배가 더부룩하고 기분이 축 처진 손님",
         "wrongTea": {
@@ -1932,8 +1932,8 @@
         ],
         "recipe": "chamomile_lavender",
         "clues": {
-          "lavender": "머릿속에서 뜨개 무늬가 빙글빙글",
-          "chamomile": "포근하게 잠들"
+          "mind": "머릿속에서 뜨개 무늬가 빙글빙글",
+          "sleep": "포근하게 잠들"
         },
         "forecast": "머릿속이 빙글빙글 시끄러워 잠들지 못하는 손님",
         "wrongTea": {
@@ -1958,8 +1958,8 @@
         ],
         "recipe": "chamomile_lemon_balm",
         "clues": {
-          "lemon_balm": "어깨가 뻣뻣하게 굳었어요",
-          "chamomile": "포근하게 잠들"
+          "calm": "어깨가 뻣뻣하게 굳었어요",
+          "sleep": "포근하게 잠들"
         },
         "forecast": "어깨가 뻣뻣하고 포근하게 잠들고 싶은 손님",
         "wrongTea": {
@@ -1984,8 +1984,8 @@
         ],
         "recipe": "honey_lavender",
         "clues": {
-          "honey": "칼칼",
-          "lavender": "머릿속까지 어수선"
+          "throat": "칼칼",
+          "mind": "머릿속까지 어수선"
         },
         "forecast": "목이 칼칼하고 머릿속이 어수선한 손님",
         "wrongTea": {
@@ -2010,8 +2010,8 @@
         ],
         "recipe": "lavender_rose",
         "clues": {
-          "rose": "기분이 꼬리처럼 축 처졌어요",
-          "lavender": "머릿속도 엉킨 실처럼 시끄럽"
+          "mood": "기분이 꼬리처럼 축 처졌어요",
+          "mind": "머릿속도 엉킨 실처럼 시끄럽"
         },
         "forecast": "기분이 축 처지고 머릿속이 시끄러운 손님",
         "wrongTea": {
@@ -2036,8 +2036,8 @@
         ],
         "recipe": "lavender_mint",
         "clues": {
-          "mint": "더부룩",
-          "lavender": "머릿속에서 웅성웅성"
+          "tummy": "더부룩",
+          "mind": "머릿속에서 웅성웅성"
         },
         "forecast": "배가 더부룩하고 머릿속이 웅성웅성한 손님",
         "wrongTea": {
@@ -2062,8 +2062,8 @@
         ],
         "recipe": "ginger_rose",
         "clues": {
-          "ginger": "으슬으슬",
-          "rose": "기분도 축 처졌어요"
+          "chill": "으슬으슬",
+          "mood": "기분도 축 처졌어요"
         },
         "forecast": "몸이 으슬으슬하고 기분이 축 처진 손님",
         "wrongTea": {
